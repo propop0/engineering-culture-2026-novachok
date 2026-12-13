@@ -1,3 +1,5 @@
+[![CI](https://github.com/propop0/engineering-culture-2026-novachok/actions/workflows/ci.yml/badge.svg)](https://github.com/propop0/engineering-culture-2026-novachok/actions/workflows/ci.yml)
+
 # Трекер спільних витрат
 
 ## Призначення
