@@ -65,3 +65,9 @@ make lint
 ## Ендпойнти
 
 - `DELETE /items/{id}` — видалення помилкової витрати (204 або 404).
+
+## Запуск з релізу
+
+```bash
+docker run --rm -p 8000:8000 ghcr.io/propop0/engineering-culture-2026-novachok:v0.1.0
+```
