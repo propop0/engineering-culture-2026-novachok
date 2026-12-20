@@ -2,7 +2,7 @@
 
 ## Статус
 
-Accepted, 20.12.2026, [https://github.com/propop0/engineering-culture-2026-novachok/pull/TBD](https://github.com/propop0/engineering-culture-2026-novachok/pull/TBD)
+Accepted, 20.12.2026, [https://github.com/propop0/engineering-culture-2026-novachok/pull/30](https://github.com/propop0/engineering-culture-2026-novachok/pull/TBD)
 
 ## Контекст
 
