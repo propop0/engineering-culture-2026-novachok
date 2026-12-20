@@ -58,3 +58,22 @@ docker logs -f <container_id>
 ```bash
 docker run --rm -p 8000:8000 ghcr.io/propop0/engineering-culture-2026-novachok:v0.1.0
 ```
+
+## Сервіс віддає 500
+
+Як побачити масштаб і причину в логах та метриках:
+
+```bash
+curl -fsS http://127.0.0.1:8000/metrics
+grep -c '"status": 500' incident.log
+grep '"status": 500' incident.log | head -5
+```
+
+Що зробити першим (знайти останню зміну, відкотити і перевірити відновлення):
+
+```bash
+git log --oneline -5 main
+git revert --no-edit <commit_hash>
+python3 tools/healthcheck.py http://127.0.0.1:8000
+python3 tools/load.py --seconds 120
+```
